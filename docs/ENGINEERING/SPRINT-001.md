@@ -1,6 +1,6 @@
 # Sprint 001 — Civilisation Foundation
 
-**Status:** Ready for discovery and implementation  
+**Status:** Active — documentation submitted for review  
 **Scope:** Architecture baseline, protocol conventions, identity discovery, core service proof of concept and security baseline.
 
 ## Goal
@@ -9,8 +9,8 @@ Establish a source-controlled, testable foundation for IRRÉEL without duplicati
 ## Work items
 | ID | Work item | Priority | Dependency |
 |---|---|---|---|
-| IRF-001 | Establish master architecture repository | P0 | — |
-| IRF-002 | Publish founding charter and decision log | P0 | IRF-001 |
+| IRF-001 | Review and adopt the founding architecture baseline (PR #1) | P0 | — |
+| IRF-002 | Establish charter amendment and decision records | P0 | IRF-001 |
 | IRF-003 | Define institutional registry schema and lifecycle | P0 | IRF-001 |
 | CPS-001 | Establish CPS specification structure and versioning | P0 | IRF-001 |
 | CPS-002 | Define common API conventions and error model | P1 | CPS-001 |
@@ -23,7 +23,7 @@ Establish a source-controlled, testable foundation for IRRÉEL without duplicati
 | IDN-002 | Build a secure identity integration proof of concept | P1 | IDN-001 |
 | IDN-003 | Demonstrate institutional identity and membership boundaries | P1 | IDN-001, IDN-002 |
 | NEX-001 | Define NEXUS service identity and delegated permissions | P1 | CPS-001, IDN-001 |
-| SEC-001 | Establish threat model, security baseline and audit requirements | P0 | IRF-001 |
+| SEC-001 | Establish threat model and security baseline verification | P0 | IRF-001 |
 
 ## Required discovery before implementation
 Inspect:
@@ -34,7 +34,7 @@ Inspect:
 - Existing infrastructure, DNS and hosting configuration. Do not assume a VPS or production region exists without evidence.
 
 ## Acceptance criteria
-- [ ] Founding decisions and charter are version controlled.
+- [ ] Founding decisions and charter are version controlled and reviewed.
 - [ ] Institutional codes and lifecycle are documented.
 - [ ] CPS conventions and versioning are documented.
 - [ ] Existing identity implementations are inventoried and a source-of-truth decision is recorded.
