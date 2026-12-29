@@ -57,3 +57,47 @@ No provider is approved until the checks below are evidenced in writing or teste
 ## Decision rule
 
 Do not deploy production mail transport until port 25, static IP, PTR, provider policy, storage, backup, and abuse handling are confirmed. A web-hosting or serverless plan is not a substitute for dedicated SMTP infrastructure.
+
+
+## Public research update — 2026-12-30
+
+### Existing infrastructure status
+
+- No production VPS or dedicated mail-hosting account has been verified.
+- Vercel is available for web application deployment, but is not a mail transport host.
+- Cloudflare is already authoritative for `irreel.online`. The connected domain configuration reports:
+  - `walt.ns.cloudflare.com`
+  - `aurora.ns.cloudflare.com`
+- No mail DNS records have been changed.
+
+### South African candidate: Rackzar
+
+Public product and FAQ information indicates:
+- South African VPS locations include Johannesburg and Cape Town.
+- Dedicated IPv4, root access, and a PTR editor are advertised.
+- VPS plans advertise SMTP port 25 support.
+- A weekly VPS backup slot is advertised.
+- Published standard VPS pricing starts at R199/month for a 2 vCPU / 4 GB / 60 GB NVMe configuration; storage VPS options are also available.
+
+Important qualification:
+- Rackzar's legal information says it does not guarantee email deliverability from directly assigned server IPs and encourages use of a reputable outbound SMTP relay.
+- Public product pages do not establish that Rackzar has approved IRRÉEL's intended use as a public mailbox provider at the required scale.
+
+Candidate status: **Best South African VPS candidate for a technical qualification call; not approved and not purchased.**
+
+Before selection, obtain written confirmation of:
+1. Permission to operate a public email service with user mailboxes.
+2. Outbound TCP 25 policy and any volume/rate restrictions.
+3. Dedicated IPv4 allocation and PTR control.
+4. IP reputation / replacement policy.
+5. Backup retention and restore procedure.
+6. Abuse complaint handling and suspension policy.
+7. Available international backup or private-network options.
+
+### Other candidate: Web Telecom Services
+
+Their VPS page advertises dedicated IPv4 and reverse DNS on eligible plans, and outbound port 25 opening on request. This remains a secondary candidate pending confirmation of public email provider use.
+
+### International backup
+
+No international backup provider/account is confirmed. Do not select AWS, Hetzner, or Oracle Cloud solely because an account exists; confirm outbound SMTP restrictions, data residency, backup durability, and recovery costs first.
